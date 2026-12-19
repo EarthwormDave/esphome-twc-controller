@@ -163,6 +163,7 @@ namespace esphome {
         }
 
         void TWCController::print_params_() {
+            char hex[5];
             ESP_LOGCONFIG(TAG,"  TWC ID: 0x%s", format_hex_to(hex, this->twcid_));
             ESP_LOGCONFIG(TAG,"  Min Current: %d", this->min_current_);
             ESP_LOGCONFIG(TAG,"  Max Current: %d", this->max_current_);
